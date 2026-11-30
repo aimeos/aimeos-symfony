@@ -16,7 +16,7 @@ jobs:
           MYSQL_PASSWORD: aimeos
     steps:
       - checkout
-      - run: wget https://getcomposer.org/download/latest-stable/composer.phar -O composer
+      - run: wget --compression=auto https://getcomposer.org/download/latest-stable/composer.phar -O composer
       - restore_cache:
           keys:
             - php83-{{ checksum "composer.json" }}
@@ -38,7 +38,7 @@ jobs:
           MYSQL_PASSWORD: aimeos
     steps:
       - checkout
-      - run: wget https://getcomposer.org/download/latest-stable/composer.phar -O composer
+      - run: wget --compression=auto https://getcomposer.org/download/latest-stable/composer.phar -O composer
       - restore_cache:
           keys:
             - php85-{{ checksum "composer.json" }}
